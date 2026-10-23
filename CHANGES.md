@@ -1,5 +1,13 @@
 # Change Log
 
+## 1.147 - 2026-11-02
+
+### @cesium/engine
+
+#### Additions :tada:
+
+- Adds new accessors to facilitate traversal of the glTF node hierarchy in the Model class. This now includes unnamed nodes, as well. [#13970](https://github.com/CesiumGS/cesium/pull/13970)
+
 ## 1.146 - 2026-10-01
 
 ### Major Announcements :loudspeaker:
